@@ -1,0 +1,32 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "theorem_names": [
+    "C10aGrothendieckCore.int_sq_nonneg",
+    "C10aGrothendieckCore.int_mul_nonneg_of_three",
+    "C10aGrothendieckCore.central_interval_inner_nonneg",
+    "C10aGrothendieckCore.central_interval_outer_nonneg",
+    "C10aGrothendieckCore.tail_schur_complement_identity",
+    "C10aGrothendieckCore.tail_schur_complement_scalar_ineq",
+    "C10aGrothendieckCore.tail_schur_complement_cauchy_schwarz",
+    "C10aGrothendieckCore.bridge_square_loss_identity",
+    "C10aGrothendieckCore.bridge_square_loss_ineq",
+    "C10aGrothendieckCore.cubic_monomial_to_bernstein_exact",
+    "C10aGrothendieckCore.cubic_bernstein_convex_hull_bound",
+    "C10aGrothendieckCore.four_parity_repair_bound",
+    "C10aGrothendieckCore.circle_N7_combinatorial_dichotomy",
+    "C10aGrothendieckCore.circle_N7_lower3_universal",
+    "C10aGrothendieckCore.circle_N9_combinatorial_trichotomy",
+    "C10aGrothendieckCore.circle_N9_lower4_universal",
+    "C10aGrothendieckCore.phi_3_10_u0_exact",
+    "C10aGrothendieckCore.phi_3_10_u1_exact",
+    "C10aGrothendieckCore.operator_norm_unit_certified",
+    "C10aGrothendieckCore.c10a_world_record_strict_margin"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

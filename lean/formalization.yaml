@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: v0.4
+project:
+  name: Tail Schur Complement, Dual-Channel Bridge, Cubic Bernstein, and Angular Combinatorics Core for the Real Grothendieck Constant (C_10a)
+  description: Standalone zero-Mathlib Lean 4.35.0 formalization of the algebraic, combinatorial, spectral, Bernstein-continuum, and exact arithmetic core underlying the real Grothendieck constant lower bound K_G^R > 250000000000 / 140983471389 > 1.77325751406846. Proves central-interval rearrangement signs, the infinite-dimensional tail Schur complement Cauchy-Schwarz bound, dual-channel bridge square-loss inequalities, exact cubic monomial-to-Bernstein convex-hull bounds, all 16 four-parity repair configurations, universal Z_7 (35 subsets) and Z_9 (126 subsets) angular circle dichotomies/trichotomies, exact Taylor curvature of Phi_{3/10}, unit operator-norm certification across all 11 odd modes, and strict record dominance over [Gu2026]. Paired with exact zero-float continuum interval verification in Zenodo doi:10.5281/zenodo.25249485.
+  authors:
+  - Reid Ryo Kawane
+  responsible_maintainers:
+  - Reid Ryo Kawane
+  license: Apache-2.0
+  orcid: 0009-0001-5616-7112
+  github: mrsoarer-rgb
+classification:
+  arxiv:
+  - math.FA
+  - math.CO
+  - cs.LO
+  msc2020:
+  - 46B07
+  - 47A07
+  - 03B35
+  - 68V15
+sources:
+- title: Lower Bound K_G^R > 1.77325751406846 for the Real Grothendieck Constant via Exponential Heat-Evolution Kernel and Exact Continuum Certification
+  authors:
+  - Reid Ryo Kawane
+  id: https://doi.org/10.5281/zenodo.25249485
+  type: original-proof
+  relationship: other
+  author_endorsement: participated
+  note: Original standalone zero-Mathlib Lean 4.35.0 formalization and Zenodo preprint (unrefereed); all 20 structural, Schur-complement, Bernstein, circle-combinatorial, operator-norm, and margin theorems are Lean-checked here, while the continuum Gaussian-integral certificate is verified by zero-float exact interval checkers in the companion Zenodo archive.
+- title: 'Optimization Constants in Mathematics: C_10a (The real Grothendieck constant)'
+  authors:
+  - Terence Tao
+  id: https://github.com/teorth/optimizationproblems/blob/main/constants/10a.md
+  type: other
+  relationship: background
+  author_endorsement: not-contacted
+status:
+  scope: 20 standalone zero-Mathlib Lean 4.35.0 target theorems (zero external imports, zero sorry, zero native_decide, standard axioms only) formalizing the central-interval rearrangement, tail Schur complement, dual-channel bridge loss, cubic Bernstein hull, four-parity repair, Z_7/Z_9 angular combinatorics, Phi_{3/10} Taylor coefficients, 11-mode unit operator norm, and strict record margin > 1.77325751406846. The continuum integral enclosures are certified separately in Zenodo 10.5281/zenodo.25249485.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - Classical.choice
+  - Quot.sound
+  - propext
+  main_results:
+  - declaration: C10aGrothendieckCore.int_sq_nonneg
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.int_mul_nonneg_of_three
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.central_interval_inner_nonneg
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.central_interval_outer_nonneg
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.tail_schur_complement_identity
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.tail_schur_complement_scalar_ineq
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.tail_schur_complement_cauchy_schwarz
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.bridge_square_loss_identity
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.bridge_square_loss_ineq
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.cubic_monomial_to_bernstein_exact
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.cubic_bernstein_convex_hull_bound
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.four_parity_repair_bound
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.circle_N7_combinatorial_dichotomy
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.circle_N7_lower3_universal
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.circle_N9_combinatorial_trichotomy
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.circle_N9_lower4_universal
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.phi_3_10_u0_exact
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.phi_3_10_u1_exact
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.operator_norm_unit_certified
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C10aGrothendieckCore.c10a_world_record_strict_margin
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: manual
+    prompting_notes: Reid Ryo Kawane directed problem selection, verification architecture, adversarial tamper tests, and final audit of the formalization and companion archive.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    framework: Antigravity
+    tool_setup: Zero-Mathlib Lean 4.35.0, lake comparator --paranoid (lean4lean, nanoda, con-leche, con-ron), and standalone exact-integer verifiers.
+  notes: AI-assisted research and formalization under human direction and audit; all 20 Lean 4.35.0 target theorems use zero external imports, zero sorry, zero native_decide, and standard axioms only.
+review:
+  status: self-assessed
+  notes: Not externally peer reviewed. Mechanically verified locally via Lean 4.35.0 and lake comparator --paranoid across all 6 kernels (Lean default, Lean paranoid, lean4lean, nanoda, con-leche, con-ron), paired with cross-architecture exact interval verification archived at Zenodo doi:10.5281/zenodo.25249485.
